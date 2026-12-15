@@ -22,7 +22,7 @@ Dos sesiones se superponen si el mismo día `inicio_a < fin_b` y `inicio_b < fin
 
 ## Pasos
 1. Normaliza días y horas. Lista cualquier dato faltante o mal escrito.
-2. Evalúa cada regla de forma sistemática, par por par, y registra cada conflicto: regla, curso, sección, docente, aula, día, hora, gravedad (alta si impide dictar la clase; media si requiere ajuste de carga o electivos).
+2. Evalúa cada regla con código, de forma sistemática, par por par, y registra cada conflicto: regla, curso, sección, docente, aula, día, hora, gravedad (alta si impide dictar la clase; media si requiere ajuste de carga o electivos).
 3. Propón un ajuste por conflicto: mover de día u hora dentro de la disponibilidad, cambiar aula libre o reasignar sección. Justifica cada ajuste.
 4. Aplica los ajustes en una copia del horario y **vuelve a validar las 6 reglas**. Repite hasta tener cero conflictos o explica cuál no tiene solución sin una decisión de la Dirección.
 5. Resalta en amarillo las filas cambiadas en el Excel ajustado.
@@ -36,3 +36,11 @@ Dos sesiones se superponen si el mismo día `inicio_a < fin_b` y `inicio_b < fin
 ## Reglas
 - No publiques ni envíes el horario: la Dirección decide.
 - Si una propuesta afecta a un docente que ya avisó una restricción por correo, menciónalo.
+
+## Errores conocidos
+Agrega aquí cada caso nuevo que falle.
+- Las horas pueden venir como texto ("08:00") o como hora de Excel: normalízalas antes de comparar.
+- Sesiones contiguas no son un cruce.
+- Un ajuste puede crear un conflicto nuevo en otra regla: por eso se revalidan las 6 después de cada ronda.
+- La carga máxima es por docente y viene en la disponibilidad; no asumas un valor único para todos.
+- Los días pueden venir con o sin tilde o abreviados (Miércoles, Miercoles, Mié): unifícalos.
