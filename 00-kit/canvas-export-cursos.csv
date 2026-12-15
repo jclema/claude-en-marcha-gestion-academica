@@ -1,0 +1,13 @@
+﻿canvas_course_id,curso,nombre_curso,seccion,ciclo,periodo,docente,correo_docente,estudiantes_matriculados
+48100,OPE102,Fundamentos de Operaciones,1,2,2026-2,Ana Lucía Paredes,ana.paredes@ejemplo.edu.pe,18
+48101,OPE102,Fundamentos de Operaciones,2,2,2026-2,Bruno Salazar,bruno.salazar@ejemplo.edu.pe,22
+48102,EST202,Estadística para Ingeniería,1,2,2026-2,Carla Mendoza,carla.mendoza@ejemplo.edu.pe,40
+48103,OPE204,Gestión de Inventarios,1,4,2026-2,Diego Fernández,diego.fernandez@ejemplo.edu.pe,20
+48104,OPE204,Gestión de Inventarios,2,4,2026-2,Diego Fernández,diego.fernandez@ejemplo.edu.pe,14
+48105,INV206,Investigación de Operaciones I,1,4,2026-2,Elena Quispe,elena.quispe@ejemplo.edu.pe,34
+48106,OPE306,Planeamiento y Control de la Producción,1,6,2026-2,Fernando Rojas,fernando.rojas@ejemplo.edu.pe,36
+48107,LOG308,Logística y Cadena de Suministro,1,6,2026-2,Gabriela Torres,gabriela.torres@ejemplo.edu.pe,19
+48108,LOG308,Logística y Cadena de Suministro,2,6,2026-2,Hugo Vargas,hugo.vargas@ejemplo.edu.pe,17
+48109,CAL310,Gestión de la Calidad,1,6,2026-2,Isabel Chávez,isabel.chavez@ejemplo.edu.pe,36
+48110,OPE408,Simulación de Sistemas,1,8,2026-2,Jorge Medina,jorge.medina@ejemplo.edu.pe,30
+48111,PRY410,Gestión de Proyectos,1,8,2026-2,Bruno Salazar,bruno.salazar@ejemplo.edu.pe,30
