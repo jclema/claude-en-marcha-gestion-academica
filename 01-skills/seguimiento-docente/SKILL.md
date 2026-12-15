@@ -18,8 +18,8 @@ description: Arma un tablero de cumplimiento docente con semáforo (verde, amari
 | Asistencia docente del mes | Sin faltas | 1 falta justificada | Faltas sin justificar |
 
 ## Pasos
-1. Fija la fecha de corte (hoy, salvo que el usuario diga otra).
-2. Calcula cada indicador por sección con su evidencia (evaluación y fechas, semana, número de entregas, fecha de la falta).
+1. Fija la fecha de corte: la que diga el usuario o la que traigan los criterios de la carrera; si no hay, hoy. Declárala en el resultado.
+2. Calcula cada indicador con código, no a ojo, por sección y con su evidencia (evaluación y fechas, semana, número de entregas, fecha de la falta).
 3. Estado del docente = el peor color entre sus indicadores y secciones.
 4. Ordena: rojos primero, luego amarillos; dentro de cada color, por días de atraso.
 5. Guarda la tabla como Excel si el usuario indica carpeta.
@@ -32,3 +32,11 @@ description: Arma un tablero de cumplimiento docente con semáforo (verde, amari
 ## Reglas
 - Nunca modifiques Canvas ni envíes correos.
 - Si un dato falta en Canvas, márcalo como "sin dato" y no lo cuentes como incumplimiento sin avisar.
+
+## Errores conocidos
+Agrega aquí cada caso nuevo que falle.
+- Los CSV exportados pueden traer una marca BOM al inicio: el primer encabezado se lee mal si no se limpia.
+- Para notas sin cargar, los días se cuentan desde la evaluación hasta la fecha de corte, no hasta hoy.
+- Las tardanzas se reportan como observación; no cambian el color.
+- "Sin dato" no es incumplimiento: sepáralo y avisa.
+- Un docente con varias secciones lleva el peor color entre todas, no el promedio.
